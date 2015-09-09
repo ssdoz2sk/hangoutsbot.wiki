@@ -17,7 +17,7 @@ Chinese version:
   (https://github.com/hangoutsbot/hangoutsbot/blob/staging/INSTALL.md)
 * 一般 BOT 文檔 - 你可以在 [README.md] 找到
   (https://github.com/hangoutsbot/hangoutsbot/blob/staging/README.md)
-* 問題追蹤，在原開發者的GitHub [GitHub]
+* 問題追蹤，在原開發者的 [GitHub]
   (https://github.com/hangoutsbot/hangoutsbot/issues)
 * 本地化（？/翻譯, 我們有 [shiny new repo for that]，歡迎幫忙中文化XD
   (https://github.com/hangoutsbot/hangoutsbot-locales)
