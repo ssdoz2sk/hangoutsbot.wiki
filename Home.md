@@ -1,29 +1,30 @@
-What this wiki is for:
-* [Plugin List]
+Chinese version:
+
+這個 wiki 是：
+* [插件列表]
   (https://github.com/hangoutsbot/hangoutsbot/wiki/Plugin-List)
-* [Developer Documentation]
+* [開發者文件]
   (https://github.com/hangoutsbot/hangoutsbot/wiki/Authoring-Bot-Extensions)
-* [Configuration]
+* [結構]
   (https://github.com/hangoutsbot/hangoutsbot/wiki/Configuration)
-* [User Guide]
+* [用戶指南]
   (https://github.com/hangoutsbot/hangoutsbot/wiki/User-Guide)
   * `/bot help` will present this link in default installs
   * share this link with new bot users to get them started
 
-What it is **NOT**:
-* Installation instructions - you can find that in [INSTALL.md]
+它不是：
+* 安裝說明 - 你可以在 [INSTALL.md] 找到
   (https://github.com/hangoutsbot/hangoutsbot/blob/staging/INSTALL.md)
-* General bot documentation - that's in [README.md]
+* 一般 BOT 文檔 - 你可以在 [README.md] 找到
   (https://github.com/hangoutsbot/hangoutsbot/blob/staging/README.md)
-* Issue tracking, for that we have [GitHub]
+* 問題追蹤，在原開發者的GitHub [GitHub]
   (https://github.com/hangoutsbot/hangoutsbot/issues)
-* Localisation/translation, we have a [shiny new repo for that]
+* 本地化（？/翻譯, 我們有 [shiny new repo for that]，歡迎幫忙中文化XD
   (https://github.com/hangoutsbot/hangoutsbot-locales)
 
-Repository Details
-* The most stable copy of the bot is always [MASTER]
+Repository 詳細訊息
+* 最穩定的版本總在 [MASTER]
   (https://github.com/hangoutsbot/hangoutsbot/)
-* The latest bleeding-edge version is always [STAGING]
+* 最新的尖端技術總在 [STAGING]
   (https://github.com/hangoutsbot/hangoutsbot/tree/staging)
-  * Important: This wiki always reflects the latest features actively in 
-    development, so they may not actually be available in MASTER just yet.
+  * 說明: wiki 總表現出最新開發的, 所以它們可能還尚未在 MASTER 上實現.
