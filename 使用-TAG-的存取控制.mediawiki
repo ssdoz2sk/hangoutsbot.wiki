@@ -1,4 +1,4 @@
-This section details getting started with access control with the new [[Users-and-Conversations-Tagging|User &amp; Conversation Tagging]] feature officially introduced in bot version 2.7 and above.
+本節將會詳細介紹在版本2.7或以上如何使用新的 [[使用者與對話標記|User &amp; Conversation Tagging]]
 
 [[Users-and-Conversations-Tagging#basic-tag-manipulation|Basic tagging commands]] are also outlined in the aforementioned article
 
